@@ -1,0 +1,14 @@
+# Entorno virtual y caché de Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Ignorar datos pesados excepto .gitkeep
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Ignorar modelos entrenados pesados excepto .gitkeep
+outputs/models/*
+!outputs/models/.gitkeep

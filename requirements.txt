@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+easyocr
+pandas
+scikit-learn
+matplotlib
+seaborn
+pillow
+tqdm
+accelerate
