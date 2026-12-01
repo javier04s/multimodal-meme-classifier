@@ -70,7 +70,23 @@ Las figuras generadas automáticamente se encuentran en `outputs/figures/`:
 
 ---
 
-## 5. Instrucciones de Ejecución
+## 5. Análisis Comparativo (Preguntas Clave)
+
+1. **¿Qué modelo tuvo mejor rendimiento en el conjunto de prueba y por qué?**
+   El **Modelo Fundacional VLM (`Qwen2-VL-2B-Instruct` en modo *zero-shot*)** obtuvo el mejor rendimiento global con un **F1-Score Macro de `0.3153`** frente al **`0.2890`** de la arquitectura modular (MLP). Esto se debe a que el VLM posee conocimiento semántico previo aprendido a gran escala sobre cultura visual y lenguaje natural, lo que le permite identificar memes **Positivos** (`F1 = 0.42`, `Recall = 0.49`) sin necesidad de ejemplos de entrenamiento. No obstante, al operar sin ajuste fino (*zero-shot*), cae notablemente en la clase **Sarcástico** (`Recall = 0.13`), ya que suele interpretar la ironía visual como humor positivo. Por su parte, el MLP entrenado muestra un comportamiento más equilibrado entre las tres clases (`Recall` entre `0.24` y `0.33`), pero se ve limitado por el tamaño reducido de la muestra de entrenamiento (`630` memes) y el alto solapamiento semántico entre etiquetas de *Memotion 7k*.
+
+2. **¿Cuáles son las ventajas de entrenar un modelo pequeño fusionado versus usar un modelo gigante preentrenado mediante prompts?**
+   * **Ventajas del modelo pequeño fusionado (CNN + Transformer + MLP):**
+     * **Bajo costo computacional y latencia:** Una vez extraídos los embeddings, entrenar el MLP toma segundos y su inferencia en producción requiere mínima memoria RAM/VRAM, ejecutándose fácilmente en CPU.
+     * **Adaptación al dominio específico:** Puede ajustarse directamente a las definiciones y sesgos particulares de las etiquetas del negocio o dataset mediante función de pérdida ponderada (*Weighted Cross-Entropy*).
+     * **Salidas probabilísticas calibradas:** Entrega distribuciones de probabilidad continuas por clase (`Softmax`), ideales para ajustar umbrales de decisión y calcular curvas ROC-AUC reales.
+   * **Ventajas del modelo gigante preentrenado (VLM Zero-Shot):**
+     * **Cero costo de etiquetado y entrenamiento:** Permite desplegar un clasificador funcional de inmediato sin recolectar ni entrenar sobre datos etiquetados.
+     * **Razonamiento cruzado nativo (visión + texto):** A diferencia de la fusión tardía/temprana de vectores congelados, el VLM atiende simultáneamente a la relación espacial entre la imagen y el texto incrustado.
+
+---
+
+## 6. Instrucciones de Ejecución
 
 ```bash
 # 1. Crear y activar entorno virtual
