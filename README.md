@@ -1,4 +1,5 @@
 | | |
+|---|---|
 | **Materia** | Inteligencia Artificial: Aprendizaje Automático |
 | **Universidad** | Universidad Católica Andrés Bello (UCAB) |
 | **Profesor** | Gustavo La Fontaine |
