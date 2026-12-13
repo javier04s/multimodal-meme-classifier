@@ -67,17 +67,22 @@ Las figuras generadas automáticamente se encuentran en `outputs/figures/`:
 
 ### Figura 1: Distribución de Clases
 <img width="640" height="480" alt="distribucion_clases" src="https://github.com/user-attachments/assets/210edc7e-7078-450b-9a77-51dc7212dea1" />
+
 *Balanceo del conjunto de datos procesado (300 memes por clase).*
 
----
+
 ### Figura 2: Curvas de Aprendizaje (MLP)
 <img width="800" height="500" alt="curvas_perdida_mlp" src="https://github.com/user-attachments/assets/77f78d93-bb19-400e-8afb-8a55cbd8ddd9" />
+
 *Evolución de Training Loss vs. Validation Loss durante las 25 épocas.*
----
+
 
 ### Figura 3: Matrices de Confusión Comparativas
 <img width="1400" height="500" alt="comparacion_matrices_confusion" src="https://github.com/user-attachments/assets/a50552be-2e52-4e65-8ccf-1e477dee212c" />
+
 *Comparativa lado a lado de aciertos y errores por clase entre ambos enfoques.*
+
+
 ---
 
 ## 5. Análisis Comparativo (Preguntas Clave)
