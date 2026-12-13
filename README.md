@@ -1,3 +1,10 @@
+| | |
+| **Materia** | Inteligencia Artificial: Aprendizaje Automático |
+| **Universidad** | Universidad Católica Andrés Bello (UCAB) |
+| **Profesor** | Gustavo La Fontaine |
+| **Integrantes** | Antonela Lauria C.I: 30.969.781; Fernando Gil C.I: 29.965.270; Melanie Gamboa C.I: 31.082.086; Javier Delmoral C.I:30.823.959|
+
+---
 # Clasificador Multimodal de Memes: Arquitectura Modular vs. VLM Zero-Shot
 
 Proyecto de Inteligencia Artificial Multimodal enfocado en la clasificación de memes en tres categorías semánticas (**Ofensivo**, **Sarcástico** y **Positivo**), comparando el rendimiento de una arquitectura de fusión clásica entrenada localmente frente a un Modelo Fundacional Visión-Lenguaje (VLM) en modo *zero-shot*.
